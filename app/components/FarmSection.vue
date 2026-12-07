@@ -6,7 +6,7 @@
           <p class="mb-6 inline-flex items-center gap-2 rounded-full bg-white/70 px-4 py-2 text-xs font-semibold" data-reveal><span class="h-1.5 w-1.5 rounded-full bg-forest" /> In the field</p>
           <h2 class="display text-4xl md:text-5xl lg:text-6xl" data-lines><span class="line-mask"><span class="line-inner">Harvested by hand,</span></span><span class="line-mask"><span class="line-inner italic text-leaf">row by row.</span></span></h2>
         </div>
-        <p class="max-w-sm text-ink/70" data-reveal>Freshness starts long before the pack-house. Our pickers work the rows by hand, so only the right produce makes it into the bucket.</p>
+        <p class="max-w-sm text-ink/70" data-reveal>Freshness starts long before the pack-house. Our pickers work the rows by hand, choosing only the best produce for our customers.</p>
       </div>
 
       <!-- main stage: crossfading photos with a slow zoom -->
