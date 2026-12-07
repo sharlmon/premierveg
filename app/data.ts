@@ -107,7 +107,7 @@ export const exportShots = [
 export const farmShots = [
   { src: 'img/farm-harvest-1.webp', thumb: 'img/farm-harvest-1-sm.webp', alt: 'Five Premier Veg pickers in green uniforms harvesting beans across drip-irrigated rows', cap: 'Harvest day across the drip-irrigated rows', tag: 'Harvest day' },
   { src: 'img/farm-harvest-2.webp', thumb: 'img/farm-harvest-2-sm.webp', alt: 'Pickers in green uniforms and caps bending over bean plants with a blue bucket', cap: 'Picked by hand, row by row', tag: 'Hand-picked' },
-  { src: 'img/farm-harvest-3.webp', thumb: 'img/farm-harvest-3-sm.webp', alt: 'Close view of pickers collecting beans into blue and purple buckets', cap: 'Into the bucket, straight from the plant', tag: 'Fresh picked' },
+  { src: 'img/farm-harvest-3.webp', thumb: 'img/farm-harvest-3-sm.webp', alt: 'Close view of pickers collecting beans into blue and purple buckets', cap: 'Gently picked at peak freshness', tag: 'Fresh picked' },
   { src: 'img/farm-harvest-4.webp', thumb: 'img/farm-harvest-4-sm.webp', alt: 'The picking team working together along the bean rows', cap: 'One team, from the field to the pack-house', tag: 'Our pickers' }
 ]
 
