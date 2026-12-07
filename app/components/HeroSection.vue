@@ -49,6 +49,7 @@
 const asset = useAsset(); const { open } = useModal()
 const slides = [
   { src: 'img/hero-workers.webp', small: 'img/hero-workers-900.webp', pos: 'object-[50%_70%]' },
+  { src: 'img/farm-harvest-4.webp', pos: 'object-[12%_60%] md:object-[30%_60%]' },
   { src: 'img/beans-bunch.webp', pos: 'object-[50%_55%]' }
 ]
 const cur = ref(0)

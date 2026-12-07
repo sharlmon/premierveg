@@ -4,6 +4,7 @@
     <StatementSection />
     <MarqueeStrip />
     <ShowcaseSection />
+    <LazyFarmSection hydrate-on-visible />
     <GlobeMap />
     <CertificationsSection />
     <LazyCategoriesStrip hydrate-on-visible />
